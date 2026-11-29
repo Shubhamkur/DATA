@@ -286,10 +286,17 @@
   },
 {
     "id": "fancode",
-    "name": "55",
+    "name": "56",
     "jsonList": "https://raw.githubusercontent.com/Jitendra-unatti/fancode/refs/heads/main/data/fancode.json"
   },
-{"id":"sonyliv","name":"56","jsonList":"https://raw.githubusercontent.com/sportlive18/Sonyliv-Playlist-Autoupdate/main/sony.m3u"}
+{"id":"sonyliv","name":"57","jsonList":"https://raw.githubusercontent.com/sportlive18/Sonyliv-Playlist-Autoupdate/main/sony.m3u"}
+{"id":"Apptv","name":"58","jsonList":"https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott.m3u"},
+{"id":"Apptv","name":"59","jsonList":"https://raw.githubusercontent.com/sm-monirulislam/jago_bd_auto_update_playlist-/refs/heads/main/jago_bd_main.m3u"},
+{"id":"Apptv","name":"60","jsonList":"https://raw.githubusercontent.com/sm-monirulislam/Tapmad_Auto_Update_Playlist/refs/heads/main/tapmad_sm.m3u"},
+{"id":"Apptv","name":"61","jsonList":"https://raw.githubusercontent.com/sm-monirulislam/Toffee-Auto-Update/refs/heads/main/toffee_playlist.m3u"},
+{"id":"sony","name":"62","JsonList":"https://raw.githubusercontent.com/srhady/sonyliv_X_prime/refs/heads/main/live.m3u"},
+{"id":"sony","name":"63","JsonList":"https://raw.githubusercontent.com/srhady/sonyliv_X_prime/refs/heads/main/live.json"},
+{"id":"sony","name":"64","JsonList":"https://srhady-sliv.hf.space/live.m3u"}
 
 
 
