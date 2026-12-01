@@ -73,5 +73,40 @@
       "21": "sony_ten5.m3u8",
       "22": "bbc_earth.m3u8"
     }
-  }
+  },
+
+  "embed2": {    
+  "url": "https://sportlink10-ajp.pages.dev/ios2?url=https://sportlinks10.lovable.app/api/proxy?u=https://sonuxssliv.pages.dev/sliv/{val}.m3u8",
+    "map": {
+      "1": "sethd",
+      "2": "sabhd",
+      "3": "marathi",
+      "4": "pal",
+      "5": "aath",
+      "6": "yay",
+      "7": "maxhd",
+      "8": "max",
+      "9": "wah",
+      "10": "max2",
+      "11": "pixhd",
+      "12": "bbcearthhd",
+      "13": "ten1hd",
+      "14": "ten1",
+      "15": "ten2hd",
+      "16": "ten2",
+      "17": "ten3hd",
+      "18": "ten3",
+      "19": "ten4hd",
+      "20": "ten4",
+      "21": "ten5hd",
+      "22": "ten5"
+    }
+
+  },
+
+
+
+
+
+
 }
