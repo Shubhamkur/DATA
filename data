@@ -4,21 +4,21 @@
 
 
 "data0": {
-    "url": "https://thedaddy.li/stream/stream-{val}.php",
+    "url": "https://sonyeventsglobal.akamaized.net/hls/live/{val}/std_lrh-800300010.m3u8?hdnea=exp=1796145727~acl=/*~id=35652184234429885032005568884543~hmac=6cd743777410e6d0d714d1a78a5db60e10f676957b6ca307028d5883b4ea43da",
     "map": {
-        "1": "346",
-        "2": "369",
-        "3": "370",
-        "4": "270",
-        "5": "412",
-        "6": "65"
+     "1": "2119931/cricodi_3011/ENG",
+     "2": "2119921/cricodi_3011/HIN/",
+     "3": "2119951/cricodi_3011/TAM/",
+     "4": "2119941/cricodi_3011/TEL/",
+     "5": "2119782/cricodi_3011/KAN/",
+        
     }
 },
 
 
 
 "data1": {
-    "url": "https://tv1.ashoktyar1.workers.dev/proxy/https://techandeat.online/sliv/stream.m3u8?id={val}",
+    "url": "https://tv.ashoktvgo.workers.dev/proxy/https://techandeat.online/sliv/stream.m3u8?id={val}",
     "map": {
     "1": "1000009246",
     "2": "1000009248",
