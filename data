@@ -54,7 +54,7 @@
 
 
 "data2": {
-    "url": "https://stream-through-spark.lovable.app/api/proxy?u=https://dishmt.slivcdn.com/hls/live/{val}/hdntl=exp=1796177432~acl=%2f*~id=39ed27f5-b000-4572-911b-0a5def6fc841~data=hdntl~hmac=f8ba1d306224142e9ce89f7c465f9b2d7ae6465271c2e02729d11430feff706d/master_2000.m3u8",
+    "url": "https://stream-through-spark.lovable.app/api/proxy?u=https://dishmt.slivcdn.com/hls/live/{val}/hdntl=exp=1796263958~acl=%2f*~id=0059689e-e958-4e1e-b851-738d8c1716b9~data=hdntl~hmac=96f8c8859ceab03ae567635b1dcf04e453c93b937eaa9478cdfdff5528c2ce9e/master_2000.m3u8",
     "map": {
     "1": "2011671/SETHD",
     "2": "2011749/SABHD",
