@@ -1,352 +1,345 @@
 [
   {
-    "id": "1",
-    "name": "sportlive18 fancode2",
-    "jsonList": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode2.m3u"
+    "name": "★ m3u o_all FREE ★",
+    "url": "https://m3u.ibert.me/txt/o_all.txt",
+    "type": "web"
   },
   {
-    "id": "2",
-    "name": "sportlive18 sony",
-    "jsonList": "https://raw.githubusercontent.com/sportlive18/Sonyliv-Playlist-Autoupdate/main/sony.m3u"
+    "name": "★ iptv-org in FREE ★",
+    "url": "https://raw.githubusercontent.com/iptv-org/iptv/refs/heads/master/streams/in.m3u",
+    "type": "web"
   },
   {
-    "id": "3",
+    "name": "★ abusaeeidx mrgify FREE ★",
+    "url": "https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/refs/heads/main/Channels_data.json",
+    "type": "web"
+  },
+  {
+    "name": "★ abusaeeidx ayna FREE ★",
+    "url": "https://raw.githubusercontent.com/abusaeeidx/Ayna-BDIX-IPTV-Playlist/refs/heads/main/ayna-playlist.m3u",
+    "type": "web"
+  },
+  {
+    "name": "★ abusaeeidx combined FREE ★",
+    "url": "https://raw.githubusercontent.com/abusaeeidx/IPTV-Scraper-Zilla/main/combined-playlist.m3u",
+    "type": "web"
+  },
+  {
+    "name": "★ bdrajgaming FREE ★",
+    "url": "https://gist.githubusercontent.com/bdrajgaming654-byte/11d59f64cea2abb66c2b547dd6b9c208/raw/2fe0e827cebc2d2cde6795cc930c7d59a0f5343f/Teleghor-CLASSIC-LH.m3u",
+    "type": "web"
+  },
+  {
+    "name": "★ bdrajgaming654 FREE ★",
+    "url": "https://gist.githubusercontent.com/bdrajgaming654-byte/3de1ab6fb04c824a110c29c0ab937b6b/raw/0a90fb3faf4dedb789954f7d2054e88a74e4c10a/New%2520CLASSIC%2520LAWRENCE.m3u",
+    "type": "web"
+  },
+  {
+    "name": "★ BDSTVHUB FREE ★",
+    "url": "https://raw.githubusercontent.com/BDSTVHUB/BDStreamHub/refs/heads/main/index.html",
+    "type": "web"
+  },
+  {
+    "name": "jannatulbusra000 sports ★",
+    "url": "https://raw.githubusercontent.com/jannatulbusra000/Sports-Playlist/refs/heads/main/sports.m3u",
+    "type": "web"
+  },
+  {
+    "name": "★ nsdevaraj combined FREE ★",
+    "url": "https://gist.githubusercontent.com/nsdevaraj/48239b1a55a1df69be38126ed1092e13/raw/f7199e81df2b8aadac908901f0a710fd6f227fe5/combined_playlist.m3u",
+    "type": "web"
+  },
+  {
+    "name": "★ rajmalviyan FREE ★",
+    "url": "https://gist.githubusercontent.com/rajmalviyan/f6c2f9ceacf61a55042496db4bdc9b3d/raw/75609f33760d47223cf6ec36b769389316f2a44e/indian-iptv.m3u8"
+  },
+  {
+    "name": "★ robsoncustodio FREE ★",
+    "url": "https://gist.githubusercontent.com/robsoncustodio/3699937e7b71963ceee22525882dab5d/raw/4e41d0e64fe5bed8a1a5f61bc9ff3d25057fe3fc/minhalista.m3u",
+    "type": "web"
+  },
+  {
+    "name": "★ Sk2025365 FREE ★",
+    "url": "https://gist.githubusercontent.com/Sk2025365/90d96a8776504fd57a251b857ec83c44/raw/d3ea40709a37f0df1e8ef3408223b78c237780cb/plus.json",
+    "type": "web"
+  },
+  {
+    "name": "★ sm-monirulislam jago FREE ★",
+    "url": "https://raw.githubusercontent.com/sm-monirulislam/jago_bd_auto_update_playlist-/refs/heads/main/jago_bd_main.m3u",
+    "type": "web"
+  },
+  {
+    "name": "★ sm-monirulislam ottpl FREE ★",
+    "url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/ottpl_sm.m3u",
+    "type": "web"
+  },
+  {
+    "name": "★ sm-monirulislam Sports FREE ★",
+    "url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json",
+    "type": "web"
+  },
+  {
+    "name": "★ sm-monirulislam Sports_data FREE ★",
+    "url": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.m3u",
+    "type": "web"
+  },
+  {
+    "name": "★ Sopnnonil775 Bdix FREE ★",
+    "url": "https://raw.githubusercontent.com/Sopnnonil775/Bdix3/refs/heads/main/Bdix.m3u",
+    "type": "web"
+  },
+  {
+    "name": "Sumon2021 SUMON-IPTV.1 ★",
+    "url": "https://raw.githubusercontent.com/Sumon2021/Sumon-IPTV/refs/heads/main/SUMON-IPTV.1",
+    "type": "web"
+  },
+  {
+    "name": "★ time2shine iptv FREE ★",
+    "url": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/refs/heads/main/playlist.m3u",
+    "type": "web"
+  },
+  {
     "name": "abusaeeidx ALL",
-    "jsonList": "https://raw.githubusercontent.com/abusaeeidx/CricHd-playlists-Auto-Update-permanent/refs/heads/main/ALL.m3u"
+    "url": "https://raw.githubusercontent.com/abusaeeidx/CricHd-playlists-Auto-Update-permanent/refs/heads/main/ALL.m3u",
+    "type": "web"
   },
   {
-    "id": "4",
-    "name": "abusaeeidx ayna-playlist",
-    "jsonList": "https://raw.githubusercontent.com/abusaeeidx/Ayna-BDIX-IPTV-Playlist/refs/heads/main/ayna-playlist.m3u"
-  },
-  {
-    "id": "5",
-    "name": "abusaeeidx Channels_data",
-    "jsonList": "https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/refs/heads/main/Channels_data.json"
-  },
-  {
-    "id": "6",
-    "name": "abusaeeidx combined-playlist",
-    "jsonList": "https://raw.githubusercontent.com/abusaeeidx/IPTV-Scraper-Zilla/main/combined-playlist.m3u"
-  },
-  {
-    "id": "7",
     "name": "abusaeeidx playlist",
-    "jsonList": "https://raw.githubusercontent.com/abusaeeidx/Yupptv-Playlist/refs/heads/main/playlist.m3u"
+    "url": "https://raw.githubusercontent.com/abusaeeidx/Yupptv-Playlist/refs/heads/main/playlist.m3u",
+    "type": "web"
   },
   {
-    "id": "8",
     "name": "ahan443 z",
-    "jsonList": "https://raw.githubusercontent.com/ahan443/FAST-IPTV/refs/heads/main/z.m3u"
+    "url": "https://raw.githubusercontent.com/ahan443/FAST-IPTV/refs/heads/main/z.m3u",
+    "type": "web"
   },
   {
-    "id": "9",
     "name": "alex4528y z5",
-    "jsonList": "https://raw.githubusercontent.com/alex4528y/m3u/refs/heads/main/z5.m3u"
+    "url": "https://raw.githubusercontent.com/alex4528y/m3u/refs/heads/main/z5.m3u",
+    "type": "web"
   },
   {
-    "id": "10",
     "name": "amazeyourself jtv",
-    "jsonList": "https://raw.githubusercontent.com/amazeyourself/m3u/refs/heads/main/jtv.m3u"
+    "url": "https://raw.githubusercontent.com/amazeyourself/m3u/refs/heads/main/jtv.m3u",
+    "type": "web"
   },
   {
-    "id": "11",
     "name": "amazeyourself yupptvfast",
-    "jsonList": "https://raw.githubusercontent.com/amazeyourself/m3u/refs/heads/main/yupptvfast.m3u"
+    "url": "https://raw.githubusercontent.com/amazeyourself/m3u/refs/heads/main/yupptvfast.m3u",
+    "type": "web"
   },
   {
-    "id": "12",
-    "name": "bdrajgaming654-byte New CLASSIC LAWRENCE",
-    "jsonList": "https://gist.githubusercontent.com/bdrajgaming654-byte/3de1ab6fb04c824a110c29c0ab937b6b/raw/0a90fb3faf4dedb789954f7d2054e88a74e4c10a/New%2520CLASSIC%2520LAWRENCE.m3u"
-  },
-  {
-    "id": "13",
-    "name": "bdrajgaming654-byte Teleghor-CLASSIC-LH",
-    "jsonList": "https://gist.githubusercontent.com/bdrajgaming654-byte/11d59f64cea2abb66c2b547dd6b9c208/raw/2fe0e827cebc2d2cde6795cc930c7d59a0f5343f/Teleghor-CLASSIC-LH.m3u"
-  },
-  {
-    "id": "14",
-    "name": "BDSTVHUB index",
-    "jsonList": "https://raw.githubusercontent.com/BDSTVHUB/BDStreamHub/refs/heads/main/index.html"
-  },
-  {
-    "id": "15",
     "name": "chingithub1 Original",
-    "jsonList": "https://raw.githubusercontent.com/chingithub1/iptv/refs/heads/main/Original"
+    "url": "https://raw.githubusercontent.com/chingithub1/iptv/refs/heads/main/Original",
+    "type": "web"
   },
   {
-    "id": "16",
     "name": "doctor-8trange fancode",
-    "jsonList": "https://raw.githubusercontent.com/doctor-8trange/zyphx8/refs/heads/main/data/fancode.json"
+    "url": "https://raw.githubusercontent.com/doctor-8trange/zyphx8/refs/heads/main/data/fancode.json",
+    "type": "web"
   },
   {
-    "id": "17",
     "name": "drmlive fancode",
-    "jsonList": "https://raw.githubusercontent.com/drmlive/fancode-live-events/main/fancode.json"
+    "url": "https://raw.githubusercontent.com/drmlive/fancode-live-events/main/fancode.json",
+    "type": "web"
   },
   {
-    "id": "18",
     "name": "drmlive sonyliv",
-    "jsonList": "https://raw.githubusercontent.com/drmlive/sliv-live-events/main/sonyliv.json"
+    "url": "https://raw.githubusercontent.com/drmlive/sliv-live-events/main/sonyliv.json",
+    "type": "web"
   },
   {
-    "id": "19",
     "name": "FunctionError combined_playlist",
-    "jsonList": "https://raw.githubusercontent.com/FunctionError/PiratesTv/main/combined_playlist.m3u"
+    "url": "https://raw.githubusercontent.com/FunctionError/PiratesTv/main/combined_playlist.m3u",
+    "type": "web"
   },
   {
-    "id": "20",
     "name": "iptv o_all",
-    "jsonList": "https://iptv.b2og.com/txt/o_all.txt"
+    "url": "https://iptv.b2og.com/txt/o_all.txt",
+    "type": "web"
   },
   {
-    "id": "21",
-    "name": "iptv-org in",
-    "jsonList": "https://raw.githubusercontent.com/iptv-org/iptv/refs/heads/master/streams/in.m3u"
-  },
-  {
-    "id": "22",
-    "name": "iptv-org streams",
-    "jsonList": "https://github.com/iptv-org/iptv/tree/master/streams"
-  },
-  {
-    "id": "23",
     "name": "IPTVFlixBD bd-test",
-    "jsonList": "https://raw.githubusercontent.com/IPTVFlixBD/OopsTv/refs/heads/main/bd-test.m3u"
+    "url": "https://raw.githubusercontent.com/IPTVFlixBD/OopsTv/refs/heads/main/bd-test.m3u",
+    "type": "web"
   },
   {
-    "id": "24",
-    "name": "jannatulbusra000 sports",
-    "jsonList": "https://raw.githubusercontent.com/jannatulbusra000/Sports-Playlist/refs/heads/main/sports.m3u"
-  },
-  {
-    "id": "25",
     "name": "Jitendra-unatti fancode",
-    "jsonList": "https://raw.githubusercontent.com/Jitendra-unatti/fancode/refs/heads/main/data/fancode.json"
+    "url": "https://raw.githubusercontent.com/Jitendra-unatti/fancode/refs/heads/main/data/fancode.json",
+    "type": "web"
   },
   {
-    "id": "26",
     "name": "johirxofficial otv",
-    "jsonList": "https://raw.githubusercontent.com/johirxofficial/otv-auto-updated-playlist/main/otv.m3u"
+    "url": "https://raw.githubusercontent.com/johirxofficial/otv-auto-updated-playlist/main/otv.m3u",
+    "type": "web"
   },
   {
-    "id": "27",
     "name": "kajju027 fancode",
-    "jsonList": "https://raw.githubusercontent.com/kajju027/Fancode-Events-Json/refs/heads/main/fancode.json"
+    "url": "https://raw.githubusercontent.com/kajju027/Fancode-Events-Json/refs/heads/main/fancode.json",
+    "type": "web"
   },
   {
-    "id": "28",
     "name": "live sports",
-    "jsonList": "https://live.hacks.tools/iptv/categories/sports.m3u"
+    "url": "https://live.hacks.tools/iptv/categories/sports.m3u",
+    "type": "web"
   },
   {
-    "id": "29",
-    "name": "m3u o_all",
-    "jsonList": "https://m3u.ibert.me/txt/o_all.txt"
-  },
-  {
-    "id": "30",
     "name": "Mehedi-Hasan-404 Zee",
-    "jsonList": "https://gist.githubusercontent.com/Mehedi-Hasan-404/563e929f577ddf142220865f0d209a57/raw/0486b2c6888777b587a6c9920c53bbe519e32fb5/Zee.m3u"
+    "url": "https://gist.githubusercontent.com/Mehedi-Hasan-404/563e929f577ddf142220865f0d209a57/raw/0486b2c6888777b587a6c9920c53bbe519e32fb5/Zee.m3u",
+    "type": "web"
   },
   {
-    "id": "31",
     "name": "NiezzaYT theTV",
-    "jsonList": "https://raw.githubusercontent.com/NiezzaYT/ELHOPANESSROMTIC/refs/heads/main/theTV"
+    "url": "https://raw.githubusercontent.com/NiezzaYT/ELHOPANESSROMTIC/refs/heads/main/theTV",
+    "type": "web"
   },
   {
-    "id": "32",
-    "name": "nsdevaraj combined_playlist",
-    "jsonList": "https://gist.githubusercontent.com/nsdevaraj/48239b1a55a1df69be38126ed1092e13/raw/f7199e81df2b8aadac908901f0a710fd6f227fe5/combined_playlist.m3u"
-  },
-  {
-    "id": "33",
     "name": "opensourceflix papaos",
-    "jsonList": "https://github.com/opensourceflix/OpenSourceFlix/blob/main/papaos.m3u8"
+    "url": "https://github.com/opensourceflix/OpenSourceFlix/blob/main/papaos.m3u8"
   },
   {
-    "id": "34",
     "name": "private-zone-by-xfireflix playlist-isp-bdix",
-    "jsonList": "https://private-zone-by-xfireflix.pages.dev/playlist-isp-bdix.m3u"
+    "url": "https://private-zone-by-xfireflix.pages.dev/playlist-isp-bdix.m3u",
+    "type": "web"
   },
   {
-    "id": "35",
     "name": "Raisanbd Sports",
-    "jsonList": "https://raw.githubusercontent.com/Raisanbd/moive-rplex/refs/heads/main/Sports.m3u"
+    "url": "https://raw.githubusercontent.com/Raisanbd/moive-rplex/refs/heads/main/Sports.m3u",
+    "type": "web"
   },
   {
-    "id": "36",
-    "name": "rajmalviyan indian-iptv",
-    "jsonList": "https://gist.githubusercontent.com/rajmalviyan/f6c2f9ceacf61a55042496db4bdc9b3d/raw/75609f33760d47223cf6ec36b769389316f2a44e/indian-iptv.m3u8"
-  },
-  {
-    "id": "37",
     "name": "Rakib49 aynaott",
-    "jsonList": "https://raw.githubusercontent.com/Rakib49/Rakibiptv/refs/heads/main/aynaott.m3u"
+    "url": "https://raw.githubusercontent.com/Rakib49/Rakibiptv/refs/heads/main/aynaott.m3u",
+    "type": "web"
   },
   {
-    "id": "38",
-    "name": "robsoncustodio minhalista",
-    "jsonList": "https://gist.githubusercontent.com/robsoncustodio/3699937e7b71963ceee22525882dab5d/raw/4e41d0e64fe5bed8a1a5f61bc9ff3d25057fe3fc/minhalista.m3u"
-  },
-  {
-    "id": "39",
     "name": "siam3310 siamcdnplaylist",
-    "jsonList": "https://raw.githubusercontent.com/siam3310/cdn-tv/refs/heads/main/siamcdnplaylist.m3u"
+    "url": "https://raw.githubusercontent.com/siam3310/cdn-tv/refs/heads/main/siamcdnplaylist.m3u",
+    "type": "web"
   },
   {
-    "id": "40",
-    "name": "Sk2025365 plus",
-    "jsonList": "https://gist.githubusercontent.com/Sk2025365/90d96a8776504fd57a251b857ec83c44/raw/d3ea40709a37f0df1e8ef3408223b78c237780cb/plus.json"
-  },
-  {
-    "id": "41",
     "name": "sm-monirulislam aynaott",
-    "jsonList": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott.m3u"
+    "url": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott.m3u",
+    "type": "web"
   },
   {
-    "id": "42",
     "name": "sm-monirulislam Combined_Live_TV",
-    "jsonList": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u"
+    "url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Combined_Live_TV.m3u",
+    "type": "web"
   },
   {
-    "id": "43",
-    "name": "sm-monirulislam jago_bd_main",
-    "jsonList": "https://raw.githubusercontent.com/sm-monirulislam/jago_bd_auto_update_playlist-/refs/heads/main/jago_bd_main.m3u"
-  },
-  {
-    "id": "44",
     "name": "sm-monirulislam jio_tv",
-    "jsonList": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/jio_tv.m3u"
+    "url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/jio_tv.m3u",
+    "type": "web"
   },
   {
-    "id": "45",
     "name": "sm-monirulislam Movie_Combined",
-    "jsonList": "https://raw.githubusercontent.com/sm-monirulislam/SM-Movie-Hup-Auto-Update/refs/heads/main/Movie_Combined.m3u"
+    "url": "https://raw.githubusercontent.com/sm-monirulislam/SM-Movie-Hup-Auto-Update/refs/heads/main/Movie_Combined.m3u",
+    "type": "web"
   },
   {
-    "id": "46",
     "name": "sm-monirulislam new_isp",
-    "jsonList": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/new_isp.m3u"
+    "url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/new_isp.m3u",
+    "type": "web"
   },
   {
-    "id": "47",
-    "name": "sm-monirulislam ottpl_sm",
-    "jsonList": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/ottpl_sm.m3u"
-  },
-  {
-    "id": "48",
     "name": "sm-monirulislam RoarZone",
-    "jsonList": "https://raw.githubusercontent.com/sm-monirulislam/RoarZone-Auto-Update-playlist/refs/heads/main/RoarZone.m3u"
+    "url": "https://raw.githubusercontent.com/sm-monirulislam/RoarZone-Auto-Update-playlist/refs/heads/main/RoarZone.m3u",
+    "type": "web"
   },
   {
-    "id": "49",
-    "name": "sm-monirulislam Sports_data",
-    "jsonList": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
-  },
-  {
-    "id": "50",
-    "name": "sm-monirulislam Sports_data",
-    "jsonList": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.m3u"
-  },
-  {
-    "id": "51",
     "name": "sm-monirulislam tapmad_sm",
-    "jsonList": "https://raw.githubusercontent.com/sm-monirulislam/Tapmad_Auto_Update_Playlist/refs/heads/main/tapmad_sm.m3u"
+    "url": "https://raw.githubusercontent.com/sm-monirulislam/Tapmad_Auto_Update_Playlist/refs/heads/main/tapmad_sm.m3u",
+    "type": "web"
   },
   {
-    "id": "52",
     "name": "sm-monirulislam toffee_playlist",
-    "jsonList": "https://raw.githubusercontent.com/sm-monirulislam/Toffee-Auto-Update/refs/heads/main/toffee_playlist.m3u"
+    "url": "https://raw.githubusercontent.com/sm-monirulislam/Toffee-Auto-Update/refs/heads/main/toffee_playlist.m3u",
+    "type": "web"
   },
   {
-    "id": "53",
     "name": "sm-monirulislam Zee5",
-    "jsonList": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Zee5.m3u"
+    "url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/Zee5.m3u",
+    "type": "web"
   },
   {
-    "id": "54",
-    "name": "Sopnnonil775 Bdix",
-    "jsonList": "https://raw.githubusercontent.com/Sopnnonil775/Bdix3/refs/heads/main/Bdix.m3u"
+    "name": "sportlive18 fancode2",
+    "url": "https://raw.githubusercontent.com/sportlive18/Fancode-New-Auto-Update/main/fancode2.m3u",
+    "type": "web"
   },
   {
-    "id": "55",
+    "name": "sportlive18 sony",
+    "url": "https://raw.githubusercontent.com/sportlive18/Sonyliv-Playlist-Autoupdate/main/sony.m3u",
+    "type": "web"
+  },
+  {
     "name": "srhady live",
-    "jsonList": "https://raw.githubusercontent.com/srhady/sonyliv_X_prime/refs/heads/main/live.m3u"
+    "url": "https://raw.githubusercontent.com/srhady/sonyliv_X_prime/refs/heads/main/live.m3u",
+    "type": "web"
   },
   {
-    "id": "56",
     "name": "srhady live",
-    "jsonList": "https://raw.githubusercontent.com/srhady/sonyliv_X_prime/refs/heads/main/live.json"
+    "url": "https://raw.githubusercontent.com/srhady/sonyliv_X_prime/refs/heads/main/live.json",
+    "type": "web"
   },
   {
-    "id": "57",
     "name": "srhady live_sports",
-    "jsonList": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json"
+    "url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json",
+    "type": "web"
   },
   {
-    "id": "58",
     "name": "srhady live_sports",
-    "jsonList": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.m3u"
+    "url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.m3u",
+    "type": "web"
   },
   {
-    "id": "59",
     "name": "srhady playlist",
-    "jsonList": "https://raw.githubusercontent.com/srhady/CricketLive/refs/heads/main/playlist.m3u"
+    "url": "https://raw.githubusercontent.com/srhady/CricketLive/refs/heads/main/playlist.m3u",
+    "type": "web"
   },
   {
-    "id": "60",
     "name": "srhady playlist",
-    "jsonList": "https://raw.githubusercontent.com/srhady/crichd-speical-live-event/refs/heads/main/playlist.m3u"
+    "url": "https://raw.githubusercontent.com/srhady/crichd-speical-live-event/refs/heads/main/playlist.m3u",
+    "type": "web"
   },
   {
-    "id": "61",
     "name": "srhady sonyliv_playlist",
-    "jsonList": "https://raw.githubusercontent.com/srhady/SonyLiv/refs/heads/main/sonyliv_playlist.m3u"
+    "url": "https://raw.githubusercontent.com/srhady/SonyLiv/refs/heads/main/sonyliv_playlist.m3u",
+    "type": "web"
   },
   {
-    "id": "62",
     "name": "srhady tapmad_bd",
-    "jsonList": "https://raw.githubusercontent.com/srhady/tapmad-bd/refs/heads/main/tapmad_bd.json"
+    "url": "https://raw.githubusercontent.com/srhady/tapmad-bd/refs/heads/main/tapmad_bd.json",
+    "type": "web"
   },
   {
-    "id": "63",
     "name": "srhady tapmad_bd",
-    "jsonList": "https://raw.githubusercontent.com/srhady/tapmad-bd/refs/heads/main/tapmad_bd.m3u"
+    "url": "https://raw.githubusercontent.com/srhady/tapmad-bd/refs/heads/main/tapmad_bd.m3u",
+    "type": "web"
   },
   {
-    "id": "64",
     "name": "srhady toffee_playlist",
-    "jsonList": "https://raw.githubusercontent.com/srhady/toffee-bd/refs/heads/main/toffee_playlist.m3u"
+    "url": "https://raw.githubusercontent.com/srhady/toffee-bd/refs/heads/main/toffee_playlist.m3u",
+    "type": "web"
   },
   {
-    "id": "65",
     "name": "srhady-sliv live",
-    "jsonList": "https://srhady-sliv.hf.space/live.m3u"
+    "url": "https://srhady-sliv.hf.space/live.m3u",
+    "type": "web"
   },
   {
-    "id": "66",
     "name": "subirkumarpaul Subirmaxpro",
-    "jsonList": "https://raw.githubusercontent.com/subirkumarpaul/Subirmaxpro/refs/heads/main/Subirmaxpro"
+    "url": "https://raw.githubusercontent.com/subirkumarpaul/Subirmaxpro/refs/heads/main/Subirmaxpro",
+    "type": "web"
   },
   {
-    "id": "67",
-    "name": "Sumon2021 SUMON-IPTV.1",
-    "jsonList": "https://raw.githubusercontent.com/Sumon2021/Sumon-IPTV/refs/heads/main/SUMON-IPTV.1"
+    "name": "★ Vk1817 fancode",
+    "url": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/main/pranav.json",
+    "type": "web"
   },
   {
-    "id": "68",
-    "name": "time2shine combined",
-    "jsonList": "https://raw.githubusercontent.com/time2shine/IPTV/refs/heads/master/combined.m3u"
-  },
-  {
-    "id": "69",
-    "name": "Vk1817 pranav",
-    "jsonList": "https://raw.githubusercontent.com/Vk1817/Fancode_autoupdate/main/pranav.json"
-  },
-  {
-    "id": "70",
-    "name": "willow-api",
-    "jsonList": "https://willow-api.sayanwork-studioo.workers.dev/"
+    "name": "★ willow",
+    "url": "https://willow-api.sayanwork-studioo.workers.dev/",
+    "type": "web"
   }
 ]
