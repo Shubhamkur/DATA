@@ -8,8 +8,7 @@
 "7":"https://allrounder-live12.pages.dev/hotstar",
 "8":"https://cinexfootball.pages.dev/sony3/",
 "9":"",
-"10":"",
-"11":"",
+
 
 
 
@@ -102,7 +101,131 @@
       "22": "ten5"
     }
 
+  },
+
+"embed3": {
+  "url": "https://tv4wav.wapka.site/?{val}",
+  "map": {
+    "1": "1", // Unite8 SD1
+    "2": "2", // T Sports HD
+    "3": "3", // 0001_TSPORTS
+    "4": "4", // PTV-SPORTS-HD
+    "5": "5", // Ten Cricket
+    "6": "6", // TEN 3
+    "7": "7", // TEN 5 HD
+    "8": "8", // Star Sports 1 Hindi
+    "9": "9", // Star Sports 2 DL
+    "10": "10", // Star Sports 3
+    "11": "11", // Star Sports Select 1 HD
+    "12": "12", // Star Sports Select 2 HD
+    "13": "13", // Sony Sports Ten 1
+    "14": "14", // Sony Sports 2
+    "15": "15", // Gazi Tv HD
+    "16": "16", // Bein Sport 1
+    "17": "17", // Bein Sport 2
+    "18": "18", // Bein Xtra
+    "19": "19", // Eurosport
+    "20": "20", // Eurosport HD
+    "21": "21", // ThePapare 1
+    "22": "22", // ThePapare 2
+    "23": "23", // SKYNET SPORTS
+    "24": "24", // WWE 24*7
+    "25": "25", // KSA Sport 1
+
+    "26": "26", // Star Plus
+    "27": "27", // STAR Plus HD
+    "28": "28", // Star Gold HD
+    "29": "29", // Star Gold 2 HD
+    "30": "30", // Star Gold Romance
+    "31": "31", // Star Movies HD
+    "32": "32", // Star Movie Select HD
+    "33": "33", // Star Jalsha
+    "34": "34", // Star Jalsha HD
+    "35": "35", // Jalsha Movies HD
+    "36": "36", // Star Bangla
+    "37": "37", // STAR NEWS HD
+
+    "38": "38", // Zee TV
+    "39": "39", // Zee Cinema HD
+    "40": "40", // Zee Bangla
+    "41": "41", // Zee Bangla E
+    "42": "42", // Zee Bangla HD
+
+    "43": "43", // Sony SET HD
+    "44": "44", // Sony Sab TV
+    "45": "45", // SONY MAX HD
+    "46": "46", // Sony PIX
+    "47": "47", // Sony Aath
+
+    "48": "48", // Colors HD
+    "49": "49", // Colors Infinity HD
+    "50": "50", // Colors Bangla HD
+    "51": "51", // Sun TV
+
+    "52": "52", // Cartoon Network
+    "53": "53", // Pogo
+    "54": "54", // Nickelodeon
+    "55": "55", // Nick
+    "56": "56", // Sonic
+    "57": "57", // Nick Jr
+    "58": "58", // Disney Jr
+    "59": "59", // Disney HD International
+
+    "60": "60", // Discovery Science
+    "61": "61", // Animal Planet
+    "62": "62", // Nat Geo Wild HD
+    "63": "63", // History 18
+    "64": "64", // Travelxp HD
+
+    "65": "65", // HBO HD
+    "66": "66", // Movies Now HD
+    "67": "67", // HITS MOVIES
+    "68": "68", // Hits
+
+    "69": "69", // Enterr10 Bangla
+    "70": "70", // Sun Bangla HD
+    "71": "71", // Ruposhi Bangla
+    "72": "72", // BANGLA CINEMA
+    "73": "73", // BTV HD
+    "74": "74", // BTV Chattagram
+    "75": "75", // BTV NEWS HD
+    "76": "76", // SANGSAD TV HD
+    "77": "77", // ATN Bangla
+    "78": "78", // ATN News
+    "79": "79", // Channel I HD
+    "80": "80", // NTV HD EN-1
+    "81": "81", // Ekushey TV
+    "82": "82", // Bangla Vision
+    "83": "83", // Rtv HD
+    "84": "84", // Boishakhi TV
+    "85": "85", // Desh TV
+    "86": "86", // MYTV HD
+    "87": "87", // Mohona TV
+    "88": "88", // Ekattor TV HD
+    "89": "89", // Channel 24HD
+    "90": "90", // Jamuna Television
+    "91": "91", // DBC NEWS
+    "92": "92", // NEWS24HD
+    "93": "93", // EKHON TV
+    "94": "94", // GLOBAL TV HD
+    "95": "95", // SA TV HD
+    "96": "96", // asiantvHD
+    "97": "97", // BijoyTV
+    "98": "98", // BanglaTV HD
+    "99": "99", // Ananda TV
+    "100": "100", // Channel S
+    "101": "101", // NEXUS TV ENC1
+    "102": "102", // Channel 1
+
+    "103": "103", // Al Jazeera
+    "104": "104", // CNN
+    "105": "105", // BBC World
+    "106": "106", // Hum Sitaray
+    "107": "107", // SRK TV
+    "108": "108" // SUPER HIT
   }
+}
+
 
 
 
