@@ -3,10 +3,15 @@
   "2": "https://sonucdn-v5.pages.dev/channel/ten3",
   "3": "https://sonucdn-v5.pages.dev/channel/willow",
   "4": "https://sonucdn-v5.pages.dev/channel/prime.html",
-  "5": "https://allrounder3-0.pages.dev/eng",
-  "6": "https://allrounder3-0.pages.dev/cricket/sony-3",
-  "7": "https://allrounder-live12.pages.dev/hotstar",
-  "8": "https://cinexfootball.pages.dev/sony3/",
+  "5":"https://sonucdn-v6.pages.dev/channel/unit8hin",
+  "6":"https://sonucdn-v6.pages.dev/channel/unit8eng",
+  "7": "https://allrounder3-0.pages.dev/eng",
+  "8": "https://allrounder3-0.pages.dev/cricket/sony-3",
+  "9": "https://allrounder-live12.pages.dev/hotstar",
+  "10": "https://cinexfootball.pages.dev/sony3/",
+
+
+
   "embed0": {
     "url": "https://sportlink10-ajp.pages.dev/ios2?url=https://sportlinks10.lovable.app/api/proxy?u=https://dishmt.slivcdn.com/hls/live/{val}/hdntl=exp=1796783578~acl=%2f*~id=b91772a6-95ce-4e09-9760-fa3fbd1808bc~data=hdntl~hmac=94066236a4ecc68b1e7ca9089cd74917cf51714e3bf9ab869403d3d34d0d4df4/master_3500.m3u8",
     "map": {
