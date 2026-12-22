@@ -94,7 +94,7 @@
     }
   },
   "embed3": {
-    "url": "https://tv4wav.wapka.site/?{val}",
+    "url": "https://waptv.wapka.site/?id={val}",
     "map": 
       {
   "1": "b1lz",
