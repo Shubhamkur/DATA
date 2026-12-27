@@ -221,7 +221,7 @@
   },
 
   "data7": {
-    "url": "https://sonucdn-v7.pages.dev/star.html?id={val}",
+    "url": "https://json-v10.pages.dev/star.html?id={val}",
     "map": {
       "1": "STEN1",
       "2": "STEN2",
