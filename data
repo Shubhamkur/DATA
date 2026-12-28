@@ -221,7 +221,7 @@
   },
 
   "data7": {
-    "url": "https://sportlinkx.pages.dev/cc?id=362&{val}",
+    "url": "https://cdn-v10.pages.dev/star?id={val}",
     "map": {
       "1": "STEN1",
       "2": "STEN2",
